@@ -63,7 +63,9 @@ Analyses are performed separately for HC, IC, LC and for FIRST, LAST, MOST.
 
 3.1 Performance follows an inverted U across delay regimes
 Performance differs strongly across regimes (Figure 2):
-  ![alt text](image-3.png)    
+
+  ![alt text](image-3.png)   
+  
 Figure 2. Training performance across delay regimes. Loss curves for HC, IC, LC showing an inverted U pattern.
 •	HC: poor performance, unstable learning
 •	IC: best performance, lowest loss
@@ -77,6 +79,7 @@ Gate–performance correlations reveal three regimes (Figure 3):
 •	LC: negative → gate compensatory
 
 ![alt text](image-4.png) 
+
 Figure 3. Gate–performance correlation. Positive (HC), near zero (IC), negative (LC).
 
 3.3 Gate does not encode the cognitive rule
@@ -89,18 +92,24 @@ Thus, the gate is insensitive to the rule.
 
 3.4 Gate distribution and variance
 •	IC shows highest mean gate values, HC the lowest (Figure 4).
+
  ![alt text](image-5.png)
+ 
 Figure 4. Distribution of mean gate values across regimes. 
 IC shows highest gate values; HC the lowest.
 The histogram shows that gate values adapt to coordination regimes, with LC trials suppressing control signals, HC trials amplifying them, and IC trials balancing both — revealing the model’s sensitivity to temporal misalignment.
 
 •	Variance is low across regimes → stable gain control.
+
  ![alt text](image-6.png)
+ 
 Figure 5. Gate variance across regimes. Low variance indicates stable gain control.
 
 3.5 Temporal trajectory
 Gate trajectories are stable within regimes but differ across them, encoding a temporal coordination signature.
+
  ![alt text](image-7.png)
+ 
 Figure 6. Mean gate trajectory over time. Distinct trajectories across delay regimes.
 
 4. DISCUSSION
@@ -111,12 +120,15 @@ The dissociation between rule encoding and coordination mirrors neurophysiologic
 Physiological theories of volition propose that the sense of agency arises from the brain’s need to coordinate distributed processes operating under heterogeneous delays. Our model provides a mechanistic illustration of this idea: manipulating inter module delays alters internal coordination signals and produces regime dependent variability in performance. The scalar gate compensates when delays are long and becomes disruptive when communication is overly synchronous, mirroring proposals that volitional experience reflects the effort required to stabilize decisions under fluctuating temporal constraints.
 
 5. LIMITATIONS AND FUTURE WORK
+   
 Limitations include the use of simple RNN layers, a fixed task structure, and a single gating mechanism. Future work may incorporate biologically plausible neurons, variable length sequences, hierarchical rules, or multi source gating. Representational analyses could identify where rules are encoded. Testing on additional tasks would assess generalization.
 
-6. CONCLUSION
+7. CONCLUSION
+   
 We present a minimal modular RNN that captures fundamental principles of temporal coordination. Performance depends non linearly on delays, the gate encodes coordination demands rather than rules, and its functional role shifts across regimes. These findings offer a mechanistic account of how temporal constraints shape cognitive control.
 
 REFERENCES
+
 1.	Fries, P. (2005). A mechanism for cognitive dynamics: neuronal communication through neuronal coherence. Trends in Cognitive Sciences, 9(10), 474–480.
 2.	Fries, P. (2015). Rhythms for Cognition: Communication through Coherence. Neuron, 88(1), 220–235.
 3.	Haggard, P. (2008). Human volition: towards a neuroscience of will. Nature Reviews Neuroscience, 9(12), 934–946.
