@@ -31,8 +31,11 @@ These regimes manipulate temporal alignment between modules.
 
 2.3 Gating mechanism
 Module C produces a scalar gate 
+
  ![alt text](image-1.png)
+ 
 which multiplicatively modulates the influence of C on B. This gate acts as an internal coordination variable.
+
  ![alt text](image-2.png)
 
 2.4 Task
