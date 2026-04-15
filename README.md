@@ -20,6 +20,7 @@ Our contributions are threefold: (1) we show that performance follows an inverte
 2.1 Model architecture
 The model comprises three recurrent modules (A, B, C), each implemented as a small RNN layer with its own hidden state vector. Information flows along a directed pathway A→B→C→B, inspired by recurrent fronto parietal loops (Figure 1). Each module updates its hidden state at every time step.
  Figure 1
+ 
 ![alt text](image.png)
 
 2.2 Transmission delays
